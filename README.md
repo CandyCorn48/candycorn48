@@ -9,4 +9,4 @@
 
 <div align="center">
 
-  #### [Strawpage](https://sprinklessight.straw.page)  ✿  [Atabook](https://rainbowg3lpen.atabook.org)
+  #### [Strawpage](https://sprinklessight.straw.page) ✿
